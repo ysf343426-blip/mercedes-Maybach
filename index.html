@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Maybach S500 | Lüksün Zirvesi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">MAYBACH</div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">MAYBACH</div>
+            <ul class="nav-links">
+                <li><a href="#home">Ana Sayfa</a></li>
+                <li><a href="#specs">Özellikler</a></li>
+                <li><a href="#interior">İç Mekan</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">2025 Mercedes-Maybach S580</h1>
+            <p class="hero-subtitle fade-in-delay">Geleceğin Lüksü, Bugünün Konforu</p>
+            <a href="#specs" class="cta-button fade-in-delay-2">Keşfet</a>
+        </div>
+    </section>
+
+    <section id="specs" class="specs-section">
+        <div class="container">
+            <h2 class="section-title">2025 Teknik Özellikler</h2>
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <h3>Motor</h3>
+                    <p>4.0L V8 Biturbo + EQ Boost</p>
+                </div>
+                <div class="spec-card">
+                    <h3>Güç</h3>
+                    <p>503 HP + 20 HP</p>
+                </div>
+                <div class="spec-card">
+                    <h3>Tork</h3>
+                    <p>700 Nm</p>
+                </div>
+                <div class="spec-card">
+                    <h3>0-100 km/s</h3>
+                    <p>4.8 Saniye</p>
+                </div>
+                <div class="spec-card">
+                    <h3>Şanzıman</h3>
+                    <p>9G-TRONIC Otomatik</p>
+                </div>
+                <div class="spec-card">
+                    <h3>Çekiş</h3>
+                    <p>4MATIC Dört Tekerlekten Çekiş</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interior" class="interior-section">
+        <div class="container-fluid">
+            <div class="interior-content">
+                <div class="interior-text">
+                    <h2 class="section-title">Saf Lüksün Galerisi</h2>
+                    <p>Maybach S580'in her açısı bir sanat eseridir. Dış tasarımındaki siyahın asaleti ve iç mekanındaki
+                        "Emerald Night" ferahlığı, zıtlıkların uyumunu sergiler.</p>
+                    <p style="margin-top: 15px;">Dört bir yanındaki detaylar, kusursuz işçiliğin kanıtıdır.</p>
+                    <p style="margin-top: 20px; font-style: italic; color: var(--accent-color);">Büyütmek için
+                        görsellere tıklayınız.</p>
+                </div>
+                <div class="interior-gallery grid-4">
+                    <div class="interior-image">
+                        <img src="assets/interior_hd_wide.png" alt="Geniş Açı İç Mekan - Yeşil Ambiyans">
+                    </div>
+                    <div class="interior-image">
+                        <img src="assets/interior_detail.png" alt="Arka Konsol ve Şampanya Kadehleri">
+                    </div>
+                    <div class="interior-image">
+                        <img src="assets/exterior_side_night.png" alt="Obsidian Siyah Yan Profil">
+                    </div>
+                    <div class="interior-image">
+                        <img src="assets/hero.png" alt="Maybach Ön Izgara ve Detaylar"
+                            style="object-fit: cover; object-position: 50% 60%; transform: scale(1.6);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment" class="appointment-section">
+        <div class="container">
+            <h2 class="section-title">Özel Randevu Talebi</h2>
+            <div class="form-container fade-in">
+                <p class="form-description">Maybach ayrıcalıklarını keşfetmek için bilgilerinizi bırakın, özel
+                    temsilcimiz sizinle iletişime geçsin.</p>
+                <form id="contactForm" class="premium-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Adınız Soyadınız</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" required placeholder=" ">
+                        <label for="phone">Telefon Numaranız</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">E-posta Adresiniz</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="model" required>
+                            <option value="" disabled selected>İlgilendiğiniz Model</option>
+                            <option value="S580">Mercedes-Maybach S580</option>
+                            <option value="GLS600">Mercedes-Maybach GLS 600</option>
+                            <option value="HauteVoiture">S-Class Haute Voiture</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="cta-button form-submit">Randevu Oluştur</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Yetkili Bayi: Eskişehir</h2>
+            <div class="dealership-grid">
+                <div class="dealership-card fade-in">
+                    <div class="card-header">
+                        <h3>Birollar Otomotiv</h3>
+                        <span class="badge">Yetkili Satıcı & Servis</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="address">Yukarı Söğütönü Mahallesi, Çevre Yolu Sokak No:750/3<br>Tepebaşı / Eskişehir
+                        </p>
+                        <p class="phone">+90 222 315 03 03</p>
+                        <a href="tel:+902223150303" class="cta-button contact-btn">Hemen Ara</a>
+                        <a href="https://maps.google.com/?q=Birollar+Otomotiv+Eskişehir" target="_blank"
+                            class="cta-button map-btn">Haritada Gör</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-note">
+                <p>&copy; 2025 Mercedes-Maybach. Lüksün zirvesi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
